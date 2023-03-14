@@ -16,3 +16,7 @@
 6. Select Process Details as shown below
 
 ## Design Details
+
+In design details, we add the following details 
+
+1. Select Default Order UOM (
