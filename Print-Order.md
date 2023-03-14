@@ -19,4 +19,8 @@
 
 In design details, we add the following details 
 
-1. Select Default Order UOM (
+1. Select Default Order UOM (Unit of measurement in which customer ordered) as shown below
+2. Select Default Qty Type as shown below 
+3. Add Default Gap (Inch) (Tha gap between the design)
+ 
+ 
