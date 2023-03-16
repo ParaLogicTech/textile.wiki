@@ -27,7 +27,9 @@ After saving, attach the design file, there are two ways.
 
 1. Click on the Create button at the top right.
 2. Select Create Items and BOM options. 
- 
+
+## To Create Salesorder 
+
  # Insight 
 1. Fabric GSM: GSM stands for grams per square metre, which refers to the weight of a fabric.
 2. Fabric Quantity: Fabric quantity refer to the input of the fabric before the processing, wastages are included in this quantity type
