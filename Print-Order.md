@@ -16,6 +16,7 @@ Add the following details in design details section
 9. Add Default Gap (Inch) (Tha gap between the design)
 10. Add Default Wastage (%) (Fabric wastage during the printing)
 11. Add Default Qty (Order quantity)
+12. Click on Save button.
 
 After saving, attach the design file, there are two ways.
 
@@ -26,9 +27,18 @@ After saving, attach the design file, there are two ways.
 ## To Create Items and BOM
 
 1. Click on the Create button at the top right.
-2. Select Create Items and BOM options. 
+2. Select Create Item and BOM options. 
+3. Click on the Item and BOM button to find out the created Item and BOM.
+4. Now the status of Print order is To Confirm Order.
 
-## To Create Salesorder 
+## To Create Sales Order 
+
+1. Click on the Create button on the top right 
+2. Select Sales Order Option. 
+3. A sales order form will appear where all the details already been fetched from the Print Order. 
+4. Add the expected delivery date as shown below.
+5. Submit the Sales Order. 
+6. Now the status of Print Order is To Receive Fabric, if Fabric is provided by the customer. If fabric isn't provided by the customer, then the status is To Order Production. 
 
  # Insight 
 1. Fabric GSM: GSM stands for grams per square metre, which refers to the weight of a fabric.
