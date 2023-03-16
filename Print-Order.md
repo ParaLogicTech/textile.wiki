@@ -9,7 +9,7 @@
 5. By Selecting the Fabric Details. All the fabric details shown up.
 6. Select Process Details as shown below
 
-In design details, we add the following details 
+Add the following details in design details section 
 
 7. Select Default Order UOM (Unit of measurement in which customer ordered) as shown below
 8. Select Default Qty Type as shown below 
@@ -23,7 +23,7 @@ After saving, attach the design file, there are two ways.
 13. Click on the attach file button on the left side of the window, and then attached the file. Save and submit
 14. Now the status of the document is To Create Items
 
-## To Create Items 
+## To Create Items and BOM
 
 1. Click on the Create button at the top right.
 2. Select Create Items and BOM options. 
