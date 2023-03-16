@@ -44,3 +44,5 @@ After saving, attach the design file, there are two ways.
 1. Fabric GSM: GSM stands for grams per square metre, which refers to the weight of a fabric.
 2. Fabric Quantity: Fabric quantity refer to the input of the fabric before the processing, wastages are included in this quantity type
 2. Print Quantity: Print quantity refer to the output of the fabric after the processing, wastage are excluded in this quantity type.
+
+![Print and fabirc qty](https://user-images.githubusercontent.com/58623315/225617525-a0f37bd6-a062-4022-b9b9-6bd1715a5e4f.svg)
