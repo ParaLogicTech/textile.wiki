@@ -14,4 +14,4 @@
 
 # Crux
 1. Fabric Width and Fabric Material is mandatory if the item type is Fabric
-2. Design details are mandatory if the item type is Printed Fabric or Print Item Type is Printed Design 
+2. Design details are mandatory if the Print Item Type is Printed Design 
