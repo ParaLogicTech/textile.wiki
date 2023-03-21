@@ -1,4 +1,4 @@
-# How to make Fabric Material 
+# How to Create Fabric Material 
 
 >Digital Printing > Masters > Fabric Material
 
@@ -8,7 +8,7 @@
 4. Add Abbreviation as shown below
 5. Click on Save button
 
-# How to make Fabric Type
+# How to Create Fabric Type
 
 >Digital Printing > Masters > Fabric Type
 
