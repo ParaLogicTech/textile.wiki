@@ -1,4 +1,4 @@
-# How to make Items 
+# How to Create Items 
 
 >Digital Printing > Items 
 
