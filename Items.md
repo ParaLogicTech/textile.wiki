@@ -12,6 +12,6 @@
 7. If item is provided by the customer, check mark on *Is Customer Provided Item*, and add the customer name as shown below
 8. Add the other relevant data. Click 
 
-#Crux
+# Crux
 1. Fabric Width and Fabric Material is mandatory if the item type is Fabric
 2. Design details are mandatory if the item type is Printed Fabric or Print Item Type is Printed Design 
