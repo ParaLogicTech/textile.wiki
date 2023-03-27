@@ -2,26 +2,65 @@
 
 > Home > Digital Printing > Transactions > Print Order
 
+![Print-1](https://user-images.githubusercontent.com/58623315/227896459-4e7443b5-89e9-4afc-8415-f989b7390712.jpg)
+
 1. Go to the Print Order list and click on **Add Print Order** button.
-2. Select Customer as shown below 
+
+![Print-2](https://user-images.githubusercontent.com/58623315/227897447-98469be6-7be9-4f00-8e4b-af28b3eddf23.jpg)
+
+2. Select Customer as shown below. Order date already filled, set the delivery date. 
+
+![Print-4](https://user-images.githubusercontent.com/58623315/227899713-e26e9b39-43f9-4d1b-9959-cf705156b4f5.jpg)
+
 3. If the fabric is sent by the customer, check mark on the Fabric provided by the customer
-4. Order date already filled, set the delivery date as shown below 
-5. By Selecting the Fabric Details. All the fabric details shown up.
-6. Select Process Details as shown below
+ 
+![Print-5](https://user-images.githubusercontent.com/58623315/227900829-e9b49075-ce4c-41fb-801f-28c9fdf23876.jpg)
 
-Add the following details in design details section 
+4. In the Fabric detail section, select the fabric item as shown below. 
 
-7. Select Default Order UOM (Unit of measurement in which customer ordered) as shown below
+![Print-6](https://user-images.githubusercontent.com/58623315/227901499-ba994ab8-6c7b-47e3-ad65-8a9a882af8e3.jpg)
+
+5. All the fabric details became visible once we selected the fabric item.
+
+![Print-7](https://user-images.githubusercontent.com/58623315/227902037-ade61ca5-5e9d-46d5-9bcb-79833fd13d2b.jpg)
+
+6. Select Process Item in the Process Details section as shown below
+
+![Print-8](https://user-images.githubusercontent.com/58623315/227902929-4c5e7d3c-c599-459e-b261-4f3a11a417ce.jpg)
+
+Add the following details in the design details section 
+
+7. Select Default Order UOM (Unit of measurement in which the customer ordered) as shown below.
+
+![Print-11](https://user-images.githubusercontent.com/58623315/227909097-03a674c1-393e-444f-9d2a-63c302663def.jpg)
+
 8. Select Default Qty Type as shown below 
-9. Add Default Gap (Inch) (Tha gap between the design)
-10. Add Default Wastage (%) (Fabric wastage during the printing)
-11. Add Default Qty (Order quantity)
-12. Click on Save button.
 
-After saving, attach the design file, there are two ways.
+![Print-12](https://user-images.githubusercontent.com/58623315/227909162-05776cd3-d31e-4c99-b902-944ae44788df.jpg)
+
+9. Add Default Gap (Inch) (Tha gap between the design)
+
+![Print-13](https://user-images.githubusercontent.com/58623315/227911585-a3c6cb18-9c5e-4956-8a96-1a207e57ec21.jpg)
+
+10. Add Default Wastage (%) (Fabric wastage during the printing)
+
+![Print-14](https://user-images.githubusercontent.com/58623315/227911667-d3438702-f33b-4214-814d-c8f7aff5be65.jpg)
+
+11. Add Default Qty (Order quantity).
+
+![Print-16](https://user-images.githubusercontent.com/58623315/227911839-23e45537-8969-4e9a-8c4e-c9b9f8c7af83.jpg)
+
+12. Click on the Save button.
+
+After saving, there are two ways of attaching files.
 
 12. Drag down the design file to the screen
-13. Click on the attach file button on the left side of the window, and then attached the file. Save and submit
+13. Click on the attach file button on the left side of the window.
+
+![Print-17](https://user-images.githubusercontent.com/58623315/227912763-8acb2aff-9d99-435e-8d85-186cf1057f0b.jpg)
+
+14. A Pop-up window shows up where select the option My Device and attach the file. Save and submit.
+
 14. Now the status of the document is To Create Items
 
 ## To Create Items and BOM
