@@ -8,7 +8,7 @@
 
 ![Print-2](https://user-images.githubusercontent.com/58623315/227897447-98469be6-7be9-4f00-8e4b-af28b3eddf23.jpg)
 
-2. Select Customer as shown below. Order date already filled, set the delivery date. 
+2. Select Customer as shown below. Set the delivery date. 
 
 ![Print-4](https://user-images.githubusercontent.com/58623315/227899713-e26e9b39-43f9-4d1b-9959-cf705156b4f5.jpg)
 
@@ -28,9 +28,9 @@
 
 ![Print-8](https://user-images.githubusercontent.com/58623315/227902929-4c5e7d3c-c599-459e-b261-4f3a11a417ce.jpg)
 
-Add the following details in the design details section 
+**Add the following details in the design details section **
 
-7. Select Default Order UOM (Unit of measurement in which the customer ordered) as shown below.
+7. Select Default Order UOM as shown below.
 
 ![Print-11](https://user-images.githubusercontent.com/58623315/227909097-03a674c1-393e-444f-9d2a-63c302663def.jpg)
 
@@ -38,15 +38,15 @@ Add the following details in the design details section
 
 ![Print-12](https://user-images.githubusercontent.com/58623315/227909162-05776cd3-d31e-4c99-b902-944ae44788df.jpg)
 
-9. Add Default Gap (Inch) (Tha gap between the design)
+9. Add Default Gap (Inch).
 
 ![Print-13](https://user-images.githubusercontent.com/58623315/227911585-a3c6cb18-9c5e-4956-8a96-1a207e57ec21.jpg)
 
-10. Add Default Wastage (%) (Fabric wastage during the printing)
+10. Add Default Wastage (%)
 
 ![Print-14](https://user-images.githubusercontent.com/58623315/227911667-d3438702-f33b-4214-814d-c8f7aff5be65.jpg)
 
-11. Add Default Qty (Order quantity).
+11. Add Default Qty.
 
 ![Print-16](https://user-images.githubusercontent.com/58623315/227911839-23e45537-8969-4e9a-8c4e-c9b9f8c7af83.jpg)
 
@@ -68,20 +68,24 @@ After saving, there are two ways of attaching files.
 1. Click on the Create button at the top right.
 2. Select Create Item and BOM options. 
 3. Click on the Item and BOM button to find out the created Item and BOM.
-4. Now the status of Print order is To Confirm Order.
+4. Now the status of the Print order is To Confirm the Order.
 
-## To Create Sales Order 
+## To Create a Sales Order 
 
 1. Click on the Create button on the top right 
-2. Select Sales Order Option. 
-3. A sales order form will appear where all the details already been fetched from the Print Order. 
+2. Select the Sales Order Option. 
+3. A sales order form will appear where all the details have already been fetched from the Print Order. 
 4. Add the expected delivery date as shown below.
 5. Submit the Sales Order. 
-6. Now the status of Print Order is To Receive Fabric, if Fabric is provided by the customer. If fabric isn't provided by the customer, then the status is To Order Production. 
+6. Now the status of Print Order is To Receive Fabric if Fabric is provided by the customer. If the fabric isn't provided by the customer, then the status is To Order Production. 
 
  # Insight 
-1. Fabric GSM: GSM stands for grams per square metre, which refers to the weight of a fabric.
+1. Fabric GSM: GSM stands for grams per square meter, which refers to the weight of a fabric.
 2. Fabric Quantity: Fabric quantity refer to the input of the fabric before the processing, wastages are included in this quantity type
-2. Print Quantity: Print quantity refer to the output of the fabric after the processing, wastage are excluded in this quantity type.
+3. Print Quantity: Print quantity refer to the output of the fabric after the processing, wastage is excluded in this quantity type.
+4. Default Order UOM: Unit of measurement in which the customer ordered 
+5. Default Gap (Inch): Tha gap between the design - Provided by the customer
+6. Default Wastage (%): Fabric wastage during the printing
+7. Default Qty: Order quantity
 
 ![Print and fabirc qty](https://user-images.githubusercontent.com/58623315/225617525-a0f37bd6-a062-4022-b9b9-6bd1715a5e4f.svg)
