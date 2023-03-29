@@ -28,7 +28,7 @@
 
 ![Print-8](https://user-images.githubusercontent.com/58623315/227902929-4c5e7d3c-c599-459e-b261-4f3a11a417ce.jpg)
 
-**Add the following details in the design details section **
+**Add the following details in the design details section**
 
 7. Select Default Order UOM as shown below.
 
@@ -52,10 +52,12 @@
 
 12. Click on the Save button.
 
-After saving, there are two ways of attaching files.
+**Design File Attachments**
 
-12. Drag down the design file to the screen
-13. Click on the attach file button on the left side of the window.
+There are two ways of attaching files.
+
+1. Drag down the design file to the screen
+2. Click on the attach file button on the left side of the window.
 
 ![Print-17](https://user-images.githubusercontent.com/58623315/227912763-8acb2aff-9d99-435e-8d85-186cf1057f0b.jpg)
 
@@ -75,9 +77,8 @@ After saving, there are two ways of attaching files.
 1. Click on the Create button on the top right 
 2. Select the Sales Order Option. 
 3. A sales order form will appear where all the details have already been fetched from the Print Order. 
-4. Add the expected delivery date as shown below.
-5. Submit the Sales Order. 
-6. Now the status of Print Order is To Receive Fabric if Fabric is provided by the customer. If the fabric isn't provided by the customer, then the status is To Order Production. 
+4. Submit the Sales Order. 
+5. Now the status of Print Order is To Receive Fabric (if Fabric is provided by the customer). If the fabric isn't provided by the customer, then the status is To Order Production. 
 
  # Insight 
 1. Fabric GSM: GSM stands for grams per square meter, which refers to the weight of a fabric.
