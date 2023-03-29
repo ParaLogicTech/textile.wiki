@@ -8,7 +8,7 @@
 
 ![Print-2](https://user-images.githubusercontent.com/58623315/227897447-98469be6-7be9-4f00-8e4b-af28b3eddf23.jpg)
 
-2. Select Customer as shown below. Set the delivery date. 
+2. Select Customer and delivery date as shown below.
 
 ![Print-4](https://user-images.githubusercontent.com/58623315/227899713-e26e9b39-43f9-4d1b-9959-cf705156b4f5.jpg)
 
@@ -61,9 +61,9 @@ There are two ways of attaching files.
 
 ![Print-17](https://user-images.githubusercontent.com/58623315/227912763-8acb2aff-9d99-435e-8d85-186cf1057f0b.jpg)
 
-14. A Pop-up window shows up where select the option My Device and attach the file. Save and submit.
+3. A Pop-up window shows up where select the option My Device and attach the file. Save and submit.
 
-14. Now the status of the document is To Create Items
+4. Now the status of the document is To Create Items
 
 ## To Create Items and BOM
 
