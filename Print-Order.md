@@ -80,6 +80,33 @@ There are two ways of attaching files.
 4. Submit the Sales Order. 
 5. Now the status of Print Order is To Receive Fabric (if Fabric is provided by the customer). If the fabric isn't provided by the customer, then the status is To Order Production. 
 
+## To Order Production (Work Order)
+
+There are two ways of creating Work Order
+
+1. From Print Order 
+2. From Sales Order 
+
+### From Print Order 
+
+1. Click on Create button on the right top.
+2. Select on Work Order.
+3. Work Order appeared on the screen and all the information already been filled.
+4. Click on Save and Submit
+
+### From Sales Order 
+
+1. Click on the create button on the top right
+2. A Pop-up appeared on the screen where you need to select the item which needed to be manufactured.
+3. Select the item and click on create.
+4. A work order created with the all information in the sales order.
+
+### How Work Order Works
+
+
+
+
+
  # Insight 
 1. Fabric GSM: GSM stands for grams per square meter, which refers to the weight of a fabric.
 2. Fabric Quantity: Fabric quantity refer to the input of the fabric before the processing, wastages are included in this quantity type
