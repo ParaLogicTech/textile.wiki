@@ -92,19 +92,19 @@ There are two ways of creating a Work Order
 1. Click on Create button on the right top.
 2. Select Work Order.
 3. Work Order will appear on the screen and all the information had already been filled in.
-4. Recheck the sales order and click on Save and Submit
+4. Recheck the w and click on Save 
+
 
 ### From Sales Order 
 
 1. Click on the create button on the top right
 2. A Pop-up window will appear on the screen where you need to select the item which needed to be manufactured.
 3. Select the item and click on create.
-4. A work order is created and all the information had already been filled in from the sales order.
+4. A pop-up appeared on the screen with the work order number which is created as a draft 
 
 ### How Work Order Works
 
-
-
+1. Click on the work order number 
 
 
  # Insight 
