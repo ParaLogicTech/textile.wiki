@@ -69,20 +69,20 @@ There are two ways of attaching files.
 
 1. Click on the Create button at the top right.
 2. Select Create Item and BOM options. 
-3. Click on the Item and BOM button to find out the created Item and BOM.
-4. Now the status of the Print order is To Confirm the Order.
+3. Click the Item and BOM button to find the created Item and BOM.
+4. Now the Print order status is To Confirm the Order.
 
 ## To Create a Sales Order 
 
 1. Click on the Create button on the top right 
 2. Select the Sales Order Option. 
-3. A sales order form will appear where all the details have already been fetched from the Print Order. 
-4. Submit the Sales Order. 
-5. Now the status of Print Order is To Receive Fabric (if Fabric is provided by the customer). If the fabric isn't provided by the customer, then the status is To Order Production. 
+3. A sales order form will appear where all the details have already been filled in from the Print Order. 
+4. Save and submit the Sales Order. 
+5. Now the status of the Print Order is To Receive Fabric (if Fabric is provided by the customer). If the fabric isn't provided by the customer, then the status is To Order Production. 
 
 ## To Order Production (Work Order)
 
-There are two ways of creating Work Order
+There are two ways of creating a Work Order
 
 1. From Print Order 
 2. From Sales Order 
@@ -90,16 +90,16 @@ There are two ways of creating Work Order
 ### From Print Order 
 
 1. Click on Create button on the right top.
-2. Select on Work Order.
-3. Work Order appeared on the screen and all the information already been filled.
-4. Click on Save and Submit
+2. Select Work Order.
+3. Work Order will appear on the screen and all the information had already been filled in.
+4. Recheck the sales order and click on Save and Submit
 
 ### From Sales Order 
 
 1. Click on the create button on the top right
-2. A Pop-up appeared on the screen where you need to select the item which needed to be manufactured.
+2. A Pop-up window will appear on the screen where you need to select the item which needed to be manufactured.
 3. Select the item and click on create.
-4. A work order created with the all information in the sales order.
+4. A work order is created and all the information had already been filled in from the sales order.
 
 ### How Work Order Works
 
