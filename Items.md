@@ -5,6 +5,7 @@
 1. Click on the Item button on the dashboard.
 2. Click on Add Item Button on the right top
 3. Add Item Name, Item Group, Print Item Type, and other necessary information as shown below.
+4. Select Material Type as shown below 
 4. Check mark on Maintain stock if the item is stocked.
 5. Check mark on *is sales item*, *is purchase item*.
 6. Check mark on *include item in manufacturing*, if item use in production 
@@ -13,6 +14,5 @@
 8. Add the other relevant data and click on the save button.
 
 # Crux
-1. Fabric Width and Fabric Material is mandatory if the item type is Fabric
+1. Fabric Width and Fabric Material are mandatory if the item type is Fabric
 2. Design details are mandatory if the Print Item Type is Printed Design
-3. Material Type is mandatory for the raw materials items.  
