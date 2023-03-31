@@ -91,8 +91,8 @@ There are two ways of creating a Work Order
 
 1. Click on Create button on the right top.
 2. Select Work Order.
-3. Work Order will appear on the screen and all the information had already been filled in.
-4. Recheck the w and click on Save 
+3. Select the item and click on create.
+4. A pop-up appeared on the screen with the work order number which is created as a draft. Click on the work order number, recheck the draft then save and submit.
 
 
 ### From Sales Order 
@@ -100,11 +100,14 @@ There are two ways of creating a Work Order
 1. Click on the create button on the top right
 2. A Pop-up window will appear on the screen where you need to select the item which needed to be manufactured.
 3. Select the item and click on create.
-4. A pop-up appeared on the screen with the work order number which is created as a draft 
+4. A pop-up appeared on the screen with the work order number which is created as a draft.
+5. Click on the work order number, a work order will open ups. 
+6. If material transfer entry isn't required, check mark on the **Skip Material Transfer to WIP Warehouse**
 
 ### How Work Order Works
 
-1. Click on the work order number 
+There are two ways of looking into a work order.
+
 
 
  # Insight 
@@ -112,7 +115,7 @@ There are two ways of creating a Work Order
 2. Fabric Quantity: Fabric quantity refer to the input of the fabric before the processing, wastages are included in this quantity type
 3. Print Quantity: Print quantity refer to the output of the fabric after the processing, wastage is excluded in this quantity type.
 4. Default Order UOM: Unit of measurement in which the customer ordered 
-5. Default Gap (Inch): Tha gap between the design - Provided by the customer
+5. Default Gap (Inch): The gap between the design - Provided by the customer
 6. Default Wastage (%): Fabric wastage during the printing
 7. Default Qty: Order quantity
 
