@@ -92,7 +92,16 @@ There are two ways of creating a Work Order
 1. Click on Create button on the right top.
 2. Select Work Order.
 3. Select the item and click on create.
-4. A pop-up appeared on the screen with the work order number which is created as a draft. Click on the work order number, recheck the draft then save and submit.
+4. A pop-up appeared on the screen with the work order number which is created as a draft. 
+5. Click on the work order number, and a work order will open ups. 
+6. If material transfer entry isn't required, check mark on the **Skip Material Transfer to WIP Warehouse** in the setting as shown below
+7. Save and Submit the Work Order
+8. When the Production is finished, click on the Finish button on the top right of the work order.
+9. Enter the production quantity and click on create. 
+10. A New stock entry form will appear, and all the information has already been filled in from the work order. 
+11. Recheck the stock entry, save, and submit.
+12. Now the status of the work order is completed.
+13. And the status of the Print Order To Pack.
 
 
 ### From Sales Order 
@@ -101,12 +110,7 @@ There are two ways of creating a Work Order
 2. A Pop-up window will appear on the screen where you need to select the item which needed to be manufactured.
 3. Select the item and click on create.
 4. A pop-up appeared on the screen with the work order number which is created as a draft.
-5. Click on the work order number, a work order will open ups. 
-6. If material transfer entry isn't required, check mark on the **Skip Material Transfer to WIP Warehouse**
-
-### How Work Order Works
-
-There are two ways of looking into a work order.
+5. Repeat the above-mentioned steps to complete the work order.
 
 
 
