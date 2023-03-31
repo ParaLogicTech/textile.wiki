@@ -110,8 +110,7 @@ There are two ways of creating a Work Order
 2. A Pop-up window will appear on the screen where you need to select the item which needed to be manufactured.
 3. Select the item and click on create.
 4. A pop-up appeared on the screen with the work order number which is created as a draft.
-5. Repeat the above-mentioned steps to complete the work order.
-
+5. Repeat the above-mentioned steps to complete the work order
 
 
  # Insight 
@@ -124,3 +123,4 @@ There are two ways of creating a Work Order
 7. Default Qty: Order quantity
 
 ![Print and fabirc qty](https://user-images.githubusercontent.com/58623315/225617525-a0f37bd6-a062-4022-b9b9-6bd1715a5e4f.svg)
+
