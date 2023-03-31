@@ -1,6 +1,6 @@
 # How to Create Items 
 
->Digital Printing > Items 
+>Home > Digital Printing > Items 
 
 1. Click on the Item button on the dashboard.
 2. Click on Add Item Button on the right top
