@@ -4,7 +4,7 @@
 
 Please find the following links to the all documents
 
-Customer: https://github.com/ParaLogicTech/digital_printing/wiki/Customers
+Customers: https://github.com/ParaLogicTech/digital_printing/wiki/Customers
 
 Fabric Material & Fabric Type: https://github.com/ParaLogicTech/digital_printing/wiki/Fabric-Material-&-Fabric-Type
 
