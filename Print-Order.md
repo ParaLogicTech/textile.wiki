@@ -80,6 +80,8 @@ There are two ways of attaching files.
 4. Save and submit the Sales Order. 
 5. Now the status of the Print Order is To Receive Fabric (if Fabric is provided by the customer). If the fabric isn't provided by the customer, then the status is To Order Production. 
 
+## To Receive Fabric 
+
 ## To Order Production (Work Order)
 
 There are two ways of creating a Work Order
@@ -111,6 +113,7 @@ There are two ways of creating a Work Order
 3. Select the item and click on create.
 4. A pop-up appeared on the screen with the work order number which is created as a draft.
 5. Repeat the above-mentioned steps to complete the work order
+
 
 
  # Insight 
