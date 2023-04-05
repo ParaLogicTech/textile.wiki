@@ -63,14 +63,25 @@ There are two ways of attaching files.
 
 3. A Pop-up window shows up where select the option My Device and attach the file. Save and submit.
 
-4. Now the status of the document is To Create Items
+![Print-18](https://user-images.githubusercontent.com/58623315/230038348-15458e9a-a2dc-4435-9b56-7dbc29323d72.jpg)
+
+4. The attached file will be shown on the left side of the print order as shown below.
+
+![Print-19](https://user-images.githubusercontent.com/58623315/230039391-d23f5216-56ce-4256-8c9c-a26373d71d1a.jpg)
+
+5. Save and submit. Now the status of the document is To Create Items
+
+![Print-20](https://user-images.githubusercontent.com/58623315/230040069-c29d99cf-8812-49fb-916b-fcb06577da77.jpg)
 
 ## To Create Items and BOM
 
-1. Click on the Create button at the top right.
-2. Select Create Item and BOM options. 
-3. Click the Item and BOM button to find the created Item and BOM.
-4. Now the Print order status is To Confirm the Order.
+1. Click on the Create button at the top right. Select Create Item and BOM options. 
+
+![Print-21](https://user-images.githubusercontent.com/58623315/230040943-79eea3a4-aba8-4224-9635-b21096868328.jpg)
+
+2. Click the Item and BOM button to find the created Item and BOM.
+
+3. Now the Print order status is To Confirm the Order.
 
 ## To Create a Sales Order 
 
