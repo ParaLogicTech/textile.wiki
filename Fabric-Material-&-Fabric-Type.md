@@ -32,7 +32,7 @@
 
 2. A pop up window appeared on the screen as shown below.
 
-![Uploading Print-31.jpg…]()
+![Print-31](https://user-images.githubusercontent.com/58623315/230056328-323e7e6e-61cc-4944-9168-6e4e8ecb0ae5.jpg)
 
 3. Add Fabric Type as shown below.
 
