@@ -6,6 +6,8 @@ Please find the following links to the all documents
 
 Customers: https://github.com/ParaLogicTech/digital_printing/wiki/Customers
 
+Employee: https://github.com/ParaLogicTech/digital_printing/wiki/Employee
+
 Fabric Material & Fabric Type: https://github.com/ParaLogicTech/digital_printing/wiki/Fabric-Material-&-Fabric-Type
 
 Items: https://github.com/ParaLogicTech/digital_printing/wiki/Items
