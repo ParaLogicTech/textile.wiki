@@ -116,15 +116,19 @@ There are two ways of creating a Work Order
 12. Now the status of the work order is completed.
 13. And the status of the Print Order To Pack.
 
-
 ### From Sales Order 
 
-1. Click on the create button on the top right
+1. Click on the Create button on the top right
 2. A Pop-up window will appear on the screen where you need to select the item which needed to be manufactured.
-3. Select the item and click on create.
+3. Select the item and click on Create.
 4. A pop-up appeared on the screen with the work order number which is created as a draft.
 5. Repeat the above-mentioned steps to complete the work order
 
+## To Pack Order
+
+## To Deliver 
+
+## To Bill
 
 
  # Insight 
