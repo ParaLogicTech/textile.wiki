@@ -104,17 +104,17 @@ There are two ways of creating a Work Order
 
 1. Click on Create button on the right top.
 2. Select Work Order.
-3. Select the item and click on create.
+3. Select the item and click on Create.
 4. A pop-up appeared on the screen with the work order number which is created as a draft. 
-5. Click on the work order number, and a work order will open ups. 
+5. Click on the work order number to open up a work order. 
 6. If material transfer entry isn't required, check mark on the **Skip Material Transfer to WIP Warehouse** in the setting as shown below
 7. Save and Submit the Work Order
 8. When the Production is finished, click on the Finish button on the top right of the work order.
-9. Enter the production quantity and click on create. 
+9. Enter the production quantity and click on Create. 
 10. A New stock entry form will appear, and all the information has already been filled in from the work order. 
 11. Recheck the stock entry, save, and submit.
 12. Now the status of the work order is completed.
-13. And the status of the Print Order To Pack.
+13. And the status of the Print Order is To Deliver 
 
 ### From Sales Order 
 
@@ -123,13 +123,40 @@ There are two ways of creating a Work Order
 3. Select the item and click on Create.
 4. A pop-up appeared on the screen with the work order number which is created as a draft.
 5. Repeat the above-mentioned steps to complete the work order
-
-## To Pack Order
+6. Now the Print Order Status is To Deliver 
 
 ## To Deliver 
 
+There are two ways of creating a delivery note.
+
+### 1. From Print Order 
+
+1. Click on the Create button on the top right of the print order.
+2. Click on the Delivery Note option
+3. The Print Order has already filled in much of the information in the Delivery Note. 
+4. Add Remarks (if needed) as shown below
+5. Go through the form and add any information as per the requirement 
+6. Click on Save and Submit
+
+### 2. From Sales Order 
+
+1. Click on the Create button on the top right of the Sales Order.
+2. Click on the Delivery Note option
+3. The Print Order has already filled in much of the information in the Delivery Note. 
+4. Add Remarks (if needed) as shown below
+5. Go through the form and add any information as per the requirement 
+6. Click on Save and Submit
+7. Now the status of the Print Order is Bill.
+
 ## To Bill
 
+1. Click on the Create button on the top right of the print order.
+2. Click on the Sales Invoice option
+3. The Print Order has already filled in much of the information in the Delivery Note. 
+4. Add Remarks (if needed) as shown below
+5. Go through the form and add any information as per the requirement 
+6. Click on Save and Submit
+7. Now the status of Print Order is Completed 
 
  # Insight 
 1. Fabric GSM: GSM stands for grams per square meter, which refers to the weight of a fabric.
