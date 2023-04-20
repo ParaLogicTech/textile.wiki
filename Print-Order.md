@@ -125,6 +125,25 @@ There are two ways of creating a Work Order
 5. Repeat the above-mentioned steps to complete the work order
 6. Now the Print Order Status is To Deliver 
 
+## Packing Slip
+
+Before making delivery note, we need to create the Packing Slip
+
+There are two ways of creating Packing Slip
+
+### 1. From Print Order
+
+1. Click on create button on the top right and select Packing Slip.
+2. New packing slip showed up to the screen. 
+3. Select Package type as shown below
+4. Go through the details which already been filled from print order. 
+5. Save and Submit the Packing Slip.
+
+### From Sales Order
+1. Click on create button on the top right and select Packing Slip as shown below 
+2. Repeat the above mentioned steps
+
+
 ## To Deliver 
 
 There are two ways of creating a delivery note.
