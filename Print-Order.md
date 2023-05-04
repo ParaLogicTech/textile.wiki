@@ -91,8 +91,6 @@ There are two ways of attaching files.
 4. Save and submit the Sales Order. 
 5. Now the status of the Print Order is To Receive Fabric (if Fabric is provided by the customer). If the fabric isn't provided by the customer, then the status is To Order Production. 
 
-## To Receive Fabric 
-
 ## To Order Production (Work Order)
 
 There are two ways of creating a Work Order
@@ -139,7 +137,7 @@ There are two ways of creating Packing Slip
 4. Go through the details which already been filled from print order. 
 5. Save and Submit the Packing Slip.
 
-### From Sales Order
+### 2. From Sales Order
 1. Click on create button on the top right and select Packing Slip as shown below 
 2. Repeat the above mentioned steps
 
