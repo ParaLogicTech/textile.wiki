@@ -98,7 +98,7 @@ There are two ways of creating a Work Order
 1. From Print Order 
 2. From Sales Order 
 
-### From Print Order 
+### 1. From Print Order 
 
 1. Click on Create button on the right top.
 2. Select Work Order.
@@ -114,7 +114,7 @@ There are two ways of creating a Work Order
 12. Now the status of the work order is completed.
 13. And the status of the Print Order is To Deliver 
 
-### From Sales Order 
+### 2. From Sales Order 
 
 1. Click on the Create button on the top right
 2. A Pop-up window will appear on the screen where you need to select the item which needed to be manufactured.
