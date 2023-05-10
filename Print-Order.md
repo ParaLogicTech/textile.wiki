@@ -112,19 +112,27 @@ There are two ways of attaching files.
 
 ![Print-7 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/442ccbed-d1d3-4451-b953-e03bba4ddeb3)
 
-4. All the relevant information already been filled from the print order. If material transfer entry isn't required, check mark on the **Skip Material Transfer to WIP Warehouse** in the setting as shown below.
+4. All the relevant information already been filled from the print order. If material transfer entry isn't required, check mark on the **Skip Material Transfer to WIP Warehouse** in the setting as shown below. Save and Submit the Work Order
 
 ![Print-8 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/9c04018f-67c5-449d-acfa-4dfc2f758964)
 
-5. Save and Submit the Work Order
+5.When the Production is finished, click on the Finish button on the top right of the work order.
 
-6.When the Production is finished, click on the Finish button on the top right of the work order.
-7. Enter the production quantity and click on Create. 
-8. A New stock entry form will appear, and all the information has already been filled in from the work order. 
-9. Recheck the stock entry, save, and submit.
-10. Now the status of the work order is completed.
-11. And the status of the Print Order is To Deliver 
+![Print-9](https://github.com/ParaLogicTech/digital_printing/assets/58623315/bfe31c1b-933b-42fd-9cee-7b6f3a755376)
 
+6. Enter the production quantity and click on Create. 
+
+![Print-10](https://github.com/ParaLogicTech/digital_printing/assets/58623315/ce107ec5-d523-40cb-b3f8-1122b1713ff7)
+
+7. A New stock entry form will appear, and all the information has already been filled in from the work order. Recheck the stock entry, save, and submit.
+
+![Print-13 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/3c20a720-d514-4c03-99c5-d19106262b5f)
+
+8. Now the status of the work order is completed.
+
+![Print-14 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/9295eb32-f32e-4e85-a321-a017ce3a81c0)
+
+9. Now the status of the Print Order is To Deliver 
 
 ## Packing Slip
 
