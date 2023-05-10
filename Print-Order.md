@@ -79,57 +79,56 @@ There are two ways of attaching files.
 
 ![Print-21](https://user-images.githubusercontent.com/58623315/230040943-79eea3a4-aba8-4224-9635-b21096868328.jpg)
 
-2. Click the Item and BOM button to find the created Item and BOM.
+2. Now the Print order status is To Confirm the Order.
 
-3. Now the Print order status is To Confirm the Order.
+![Print-1 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/2d33fdb6-4288-49fd-a8cb-db188492bca4)
 
 ## To Create a Sales Order 
 
-1. Click on the Create button on the top right 
-2. Select the Sales Order Option. 
-3. A sales order form will appear where all the details have already been filled in from the Print Order. 
-4. Save and submit the Sales Order. 
-5. Now the status of the Print Order is To Receive Fabric (if Fabric is provided by the customer). If the fabric isn't provided by the customer, then the status is To Order Production. 
+1. Click on the Create button on the top right . Select the Sales Order Option. 
+
+![Print-2 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/9c05b5dc-d71c-4bb6-934c-2e6a46e92c47)
+
+3. A sales order form will appear where all the details have already been filled in from the Print Order. Save and submit the Sales Order.
+
+![Print-3-2](https://github.com/ParaLogicTech/digital_printing/assets/58623315/445384ce-5b20-40e7-a009-b2746898213d)
+
+4. Now the status of the Print Order is To Receive Fabric (if Fabric is provided by the customer). If the fabric isn't provided by the customer, then the status is To Order Production. 
+
+![Print-4 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/8ed0338f-2d37-4946-a032-7a5b1eeab8cc)
+
 
 ## To Order Production (Work Order)
 
-There are two ways of creating a Work Order
+1. Click on Create button on the right top and Select Work Order.
 
-1. From Print Order 
-2. From Sales Order 
+![Print-5 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/b850e04d-01e4-499e-8239-4baa8892703f)
 
-### 1. From Print Order 
+2. A pop-up appeared on the screen that work order is created as draft. To look into the work order click on the Work Order option on the dashboard as shown below
 
-1. Click on Create button on the right top.
-2. Select Work Order.
-3. Select the item and click on Create.
-4. A pop-up appeared on the screen with the work order number which is created as a draft. 
-5. Click on the work order number to open up a work order. 
-6. If material transfer entry isn't required, check mark on the **Skip Material Transfer to WIP Warehouse** in the setting as shown below
-7. Save and Submit the Work Order
-8. When the Production is finished, click on the Finish button on the top right of the work order.
-9. Enter the production quantity and click on Create. 
-10. A New stock entry form will appear, and all the information has already been filled in from the work order. 
-11. Recheck the stock entry, save, and submit.
-12. Now the status of the work order is completed.
-13. And the status of the Print Order is To Deliver 
+![Print-6 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/321cb367-e369-4db4-bf58-c329b826dd0e)
 
-### 2. From Sales Order 
+3. Work order list will appear on the screen where work order show up on the screen with the reference of print order number as shown below
 
-1. Click on the Create button on the top right
-2. A Pop-up window will appear on the screen where you need to select the item which needed to be manufactured.
-3. Select the item and click on Create.
-4. A pop-up appeared on the screen with the work order number which is created as a draft.
-5. Repeat the above-mentioned steps to complete the work order
-6. Now the Print Order Status is To Deliver 
+![Print-7 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/442ccbed-d1d3-4451-b953-e03bba4ddeb3)
+
+4. All the relevant information already been filled from the print order. If material transfer entry isn't required, check mark on the **Skip Material Transfer to WIP Warehouse** in the setting as shown below.
+
+![Print-8 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/9c04018f-67c5-449d-acfa-4dfc2f758964)
+
+5. Save and Submit the Work Order
+
+6.When the Production is finished, click on the Finish button on the top right of the work order.
+7. Enter the production quantity and click on Create. 
+8. A New stock entry form will appear, and all the information has already been filled in from the work order. 
+9. Recheck the stock entry, save, and submit.
+10. Now the status of the work order is completed.
+11. And the status of the Print Order is To Deliver 
+
 
 ## Packing Slip
 
 Before making delivery note, we need to create the Packing Slip
-
-There are two ways of creating Packing Slip
-
-### 1. From Print Order
 
 1. Click on create button on the top right and select Packing Slip.
 2. New packing slip showed up to the screen. 
@@ -137,16 +136,9 @@ There are two ways of creating Packing Slip
 4. Go through the details which already been filled from print order. 
 5. Save and Submit the Packing Slip.
 
-### 2. From Sales Order
-1. Click on create button on the top right and select Packing Slip as shown below 
-2. Repeat the above mentioned steps
 
 
 ## To Deliver 
-
-There are two ways of creating a delivery note.
-
-### 1. From Print Order 
 
 1. Click on the Create button on the top right of the print order.
 2. Click on the Delivery Note option
@@ -155,15 +147,6 @@ There are two ways of creating a delivery note.
 5. Go through the form and add any information as per the requirement 
 6. Click on Save and Submit
 
-### 2. From Sales Order 
-
-1. Click on the Create button on the top right of the Sales Order.
-2. Click on the Delivery Note option
-3. The Print Order has already filled in much of the information in the Delivery Note. 
-4. Add Remarks (if needed) as shown below
-5. Go through the form and add any information as per the requirement 
-6. Click on Save and Submit
-7. Now the status of the Print Order is Bill.
 
 ## To Bill
 
