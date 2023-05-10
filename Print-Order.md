@@ -173,16 +173,22 @@ There are two ways of attaching files.
 3. Go through the form and add any information as per the requirement. Click on Save and Submit
 4. Now the status of Print Order is To Bill
 
+![Print-26 (2)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/534b542c-5ba2-45bb-bb8c-454080964d99)
 
 ## To Bill
 
-1. Click on the Create button on the top right of the print order.
-2. Click on the Sales Invoice option
-3. The Print Order has already filled in much of the information in the Delivery Note. 
-4. Add Remarks (if needed) as shown below
-5. Go through the form and add any information as per the requirement 
-6. Click on Save and Submit
-7. Now the status of Print Order is Completed 
+1. Click on the Create button on the top right of the print order. Click on the Sales Invoice option
+
+![Print-27 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/7b349bbe-ccfe-4418-8acb-50a3f6a315f4)
+
+2. The Print Order has already filled in much of the information in the Delivery Note. Add Remarks (if needed).
+
+![image](https://github.com/ParaLogicTech/digital_printing/assets/58623315/58d0ecee-b36c-4ec5-9551-927bd5dec5f2)
+
+3. Go through the form and add any information as per the requirement. Click on Save and Submit.
+
+4. Now the status of Print Order is Completed.
+
 
  # Insight 
 1. Fabric GSM: GSM stands for grams per square meter, which refers to the weight of a fabric.
