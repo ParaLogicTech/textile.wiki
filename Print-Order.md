@@ -104,19 +104,19 @@ There are two ways of attaching files.
 
 ![Print-5 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/b850e04d-01e4-499e-8239-4baa8892703f)
 
-2. A pop-up appeared on the screen that work order is created as draft. To look into the work order click on the Work Order option on the dashboard as shown below
+2. A pop-up appeared on the screen that the work order is created as a draft. To look into the work order click on the Work Order option on the dashboard as shown below
 
 ![Print-6 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/321cb367-e369-4db4-bf58-c329b826dd0e)
 
-3. Work order list will appear on the screen where work order show up on the screen with the reference of print order number as shown below
+3. Work order list will appear on the screen where work order shows up on the screen with the reference to the print order number as shown below
 
 ![Print-7 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/442ccbed-d1d3-4451-b953-e03bba4ddeb3)
 
-4. All the relevant information already been filled from the print order. If material transfer entry isn't required, check mark on the **Skip Material Transfer to WIP Warehouse** in the setting as shown below. Save and Submit the Work Order
+4. All the relevant information has already been filled in from the print order. If material transfer entry isn't required, check mark on the **Skip Material Transfer to WIP Warehouse** in the setting as shown below. Save and Submit the Work Order
 
 ![Print-8 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/9c04018f-67c5-449d-acfa-4dfc2f758964)
 
-5.When the Production is finished, click on the Finish button on the top right of the work order.
+5. When the Production is finished, click on the Finish button on the top right of the work order.
 
 ![Print-9](https://github.com/ParaLogicTech/digital_printing/assets/58623315/bfe31c1b-933b-42fd-9cee-7b6f3a755376)
 
@@ -134,17 +134,27 @@ There are two ways of attaching files.
 
 9. Now the status of the Print Order is To Deliver 
 
+![Print-15 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/e7499fc1-9099-4ac9-bef5-15e945155327)
+
 ## Packing Slip
 
-Before making delivery note, we need to create the Packing Slip
+1. Click on Create button on the top right and select Packing Slip.
 
-1. Click on create button on the top right and select Packing Slip.
-2. New packing slip showed up to the screen. 
-3. Select Package type as shown below
-4. Go through the details which already been filled from print order. 
-5. Save and Submit the Packing Slip.
+![Print-16 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/d26ea917-c063-434f-b47e-e92ffdd4224e)
 
+2. New packing slip showed up on the screen. Select the Package type as shown below.
 
+![Print-19 (2)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/9adf9713-2435-4554-90d2-c624ab22e5e8)
+
+3. Add net weight and tare weight as shown below.
+
+![Print-18 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/8f343c2a-dc1e-4347-9325-c77ff933d050)
+
+4. Add packaging material as shown below
+
+5. Go through the details which already been filled from the print order. 
+
+6. Save and Submit the Packing Slip.
 
 ## To Deliver 
 
