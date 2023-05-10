@@ -152,18 +152,26 @@ There are two ways of attaching files.
 
 4. Add packaging material as shown below
 
-5. Go through the details which already been filled from the print order. 
+![image](https://github.com/ParaLogicTech/digital_printing/assets/58623315/2956468c-6015-451a-afb6-cc572660e1ce)
 
-6. Save and Submit the Packing Slip.
+5. Go through the details which already been filled from the print order. Save and Submit the Packing Slip.
+
+6. Now the status of Print order is To Deliver 
+
+![Print-23 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/22e515d7-5afa-43d9-bace-b535c8eb0a81)
 
 ## To Deliver 
 
-1. Click on the Create button on the top right of the print order.
-2. Click on the Delivery Note option
-3. The Print Order has already filled in much of the information in the Delivery Note. 
-4. Add Remarks (if needed) as shown below
-5. Go through the form and add any information as per the requirement 
-6. Click on Save and Submit
+1. Click on the Create button on the top right of the print order. Click on the Delivery Note option
+
+![Print-24 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/701e46f8-3f41-48f1-b70d-125c4b2bfc46)
+
+2. The Print Order has already filled in much of the information in the Delivery Note. 
+
+![Print-25 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/5cec0a83-8f16-4055-aa6f-43910a879834)
+
+3. Go through the form and add any information as per the requirement. Click on Save and Submit
+4. Now the status of Print Order is To Bill
 
 
 ## To Bill
