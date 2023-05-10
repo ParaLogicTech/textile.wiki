@@ -189,6 +189,7 @@ There are two ways of attaching files.
 
 4. Now the status of Print Order is Completed.
 
+![Print-30 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/d1de0fb0-1508-4a4d-b2b6-ae0302af3d67)
 
  # Insight 
 1. Fabric GSM: GSM stands for grams per square meter, which refers to the weight of a fabric.
