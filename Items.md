@@ -47,12 +47,3 @@
 2. Design details are mandatory if the Print Item Type is Printed Design.
 
 ![Print-42](https://user-images.githubusercontent.com/58623315/230062602-93c14442-7de0-4c64-b6bd-eda4bc2f920a.jpg)
-
-# Insight
-
-1. Finished Fabrics:
-2. Printed Fabrics:
-3. Greige Fabric: 
-4. Print Process:
-
-
