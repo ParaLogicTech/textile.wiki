@@ -47,3 +47,9 @@
 2. Design details are mandatory if the Print Item Type is Printed Design.
 
 ![Print-42](https://user-images.githubusercontent.com/58623315/230062602-93c14442-7de0-4c64-b6bd-eda4bc2f920a.jpg)
+
+# Insight
+
+1. Greige Fabrics: Raw Fabrics 
+2. Printed Fabrics: Fabrics which are printed during the digital printing process
+3. Ready Fabrics: Ready to deliver fabrics
