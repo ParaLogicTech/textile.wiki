@@ -51,5 +51,5 @@
 # Insight
 
 1. Greige Fabrics: Raw Fabrics 
-2. Printed Fabrics: Fabrics which are printed during the digital printing process
-3. Ready Fabrics: Ready to deliver fabrics
+2. Printed Fabrics: Ready to deliver fabrics
+3. Ready Fabrics: Ready to print fabrics
