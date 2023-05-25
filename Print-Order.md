@@ -77,8 +77,6 @@ There are two ways of attaching files.
 17. Click on the Save and submit button.
 
 
-
-
 ## To Create Items and BOM
 
 1. Click on the Create button at the top right. Select Create Item and BOM options. 
@@ -88,6 +86,8 @@ There are two ways of attaching files.
 2. Now the Print order status is To Confirm the Order.
 
 ![Print-1 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/2d33fdb6-4288-49fd-a8cb-db188492bca4)
+
+
 
 ## To Create a Sales Order 
 
@@ -118,27 +118,27 @@ There are two ways of attaching files.
 
 ![Print-7 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/442ccbed-d1d3-4451-b953-e03bba4ddeb3)
 
-4. All the relevant information has already been filled in from the print order. If material transfer entry isn't required, check mark on the **Skip Material Transfer to WIP Warehouse** in the setting as shown below. Save and Submit the Work Order
+4. All the relevant information has already been filled in from the print order. 
 
-![Print-8 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/9c04018f-67c5-449d-acfa-4dfc2f758964)
+5. Click on the Start button on the top right as shown below
 
-5. When the Production is finished, click on the Finish button on the top right of the work order.
+6. Add the Quantity for Material Transfer for Manufacture in the dialogue box as shown below
+
+7. Click on Create button to create a material transfer stock entry as shown below.
+
+8. When the Production is finished, click on the Finish button on the top right of the work order.
 
 ![Print-9](https://github.com/ParaLogicTech/digital_printing/assets/58623315/bfe31c1b-933b-42fd-9cee-7b6f3a755376)
 
-6. Enter the production quantity and click on Create. 
+9. Enter the production quantity and click on Create. Manufacture stock entry will be made automatically. 
 
 ![Print-10](https://github.com/ParaLogicTech/digital_printing/assets/58623315/ce107ec5-d523-40cb-b3f8-1122b1713ff7)
 
-7. A New stock entry form will appear, and all the information has already been filled in from the work order. Recheck the stock entry, save, and submit.
-
-![Print-13 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/3c20a720-d514-4c03-99c5-d19106262b5f)
-
-8. Now the status of the work order is completed.
+10. Now the status of the work order is completed.
 
 ![Print-14 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/9295eb32-f32e-4e85-a321-a017ce3a81c0)
 
-9. Now the status of the Print Order is To Deliver 
+11. Now the status of the Print Order is To Deliver 
 
 ![Print-15 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/e7499fc1-9099-4ac9-bef5-15e945155327)
 
@@ -181,6 +181,7 @@ There are two ways of attaching files.
 ![Print-25 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/5cec0a83-8f16-4055-aa6f-43910a879834)
 
 3. Go through the form and add any information as per the requirement. Click on Save and Submit
+
 4. Now the status of Print Order is To Bill
 
 ![Print-26 (2)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/534b542c-5ba2-45bb-bb8c-454080964d99)
