@@ -8,7 +8,7 @@
 
 ![Print-2](https://user-images.githubusercontent.com/58623315/227897447-98469be6-7be9-4f00-8e4b-af28b3eddf23.jpg)
 
-2. Select Customer and delivery date as shown below.
+2. Select the Customer and Planned delivery date as shown below.
 
 ![Print-4](https://user-images.githubusercontent.com/58623315/227899713-e26e9b39-43f9-4d1b-9959-cf705156b4f5.jpg)
 
@@ -28,50 +28,56 @@
 
 ![Print-8](https://user-images.githubusercontent.com/58623315/227902929-4c5e7d3c-c599-459e-b261-4f3a11a417ce.jpg)
 
-**Add the following details in the design details section**
+7. Select Coating Item and Softener Item if the process is Reactive as shown below
 
-7. Select Default Order UOM as shown below.
+8. Select Sublimation Paper Item and Protection Paper Item if the process is Sublimation as shown below
 
-![Print-11](https://user-images.githubusercontent.com/58623315/227909097-03a674c1-393e-444f-9d2a-63c302663def.jpg)
-
-8. Select Default Qty Type as shown below 
-
-![Print-12](https://user-images.githubusercontent.com/58623315/227909162-05776cd3-d31e-4c99-b902-944ae44788df.jpg)
-
-9. Add Default Gap (Inch).
-
-![Print-13](https://user-images.githubusercontent.com/58623315/227911585-a3c6cb18-9c5e-4956-8a96-1a207e57ec21.jpg)
-
-10. Add Default Wastage (%)
-
-![Print-14](https://user-images.githubusercontent.com/58623315/227911667-d3438702-f33b-4214-814d-c8f7aff5be65.jpg)
-
-11. Add Default Qty.
-
-![Print-16](https://user-images.githubusercontent.com/58623315/227911839-23e45537-8969-4e9a-8c4e-c9b9f8c7af83.jpg)
-
-12. Click on the Save button.
+9. Click on the save button on the top right of Print Order. Before adding more information, attach the design file.
 
 **Design File Attachments**
 
 There are two ways of attaching files.
 
-1. Drag down the design file to the screen
-2. Click on the attach file button on the left side of the window.
+* Drag down the design file to the screen
+* Click on the attach file button on the left side of the window.
 
 ![Print-17](https://user-images.githubusercontent.com/58623315/227912763-8acb2aff-9d99-435e-8d85-186cf1057f0b.jpg)
 
-3. A Pop-up window shows up where select the option My Device and attach the file. Save and submit.
+10. A Pop-up window shows up where select the option My Device and attach the file. Save and submit.
 
 ![Print-18](https://user-images.githubusercontent.com/58623315/230038348-15458e9a-a2dc-4435-9b56-7dbc29323d72.jpg)
 
-4. The attached file will be shown on the left side of the print order as shown below.
+11. The attached file will be shown on the left side of the print order as shown below.
 
 ![Print-19](https://user-images.githubusercontent.com/58623315/230039391-d23f5216-56ce-4256-8c9c-a26373d71d1a.jpg)
 
-5. Save and submit. Now the status of the document is To Create Items
 
-![Print-20](https://user-images.githubusercontent.com/58623315/230040069-c29d99cf-8812-49fb-916b-fcb06577da77.jpg)
+**Add the following details in the design details section**
+
+12. Select Default Order UOM as shown below.
+
+![Print-11](https://user-images.githubusercontent.com/58623315/227909097-03a674c1-393e-444f-9d2a-63c302663def.jpg)
+
+13. Select Default Qty Type as shown below 
+
+![Print-12](https://user-images.githubusercontent.com/58623315/227909162-05776cd3-d31e-4c99-b902-944ae44788df.jpg)
+
+14. Add Default Gap (Inch).
+
+![Print-13](https://user-images.githubusercontent.com/58623315/227911585-a3c6cb18-9c5e-4956-8a96-1a207e57ec21.jpg)
+
+15. Add Default Wastage (%)
+
+![Print-14](https://user-images.githubusercontent.com/58623315/227911667-d3438702-f33b-4214-814d-c8f7aff5be65.jpg)
+
+16. Add Default Qty or Add the quantity separately in the column if we have more than one design as shown below .
+
+![Print-16](https://user-images.githubusercontent.com/58623315/227911839-23e45537-8969-4e9a-8c4e-c9b9f8c7af83.jpg)
+
+17. Click on the Save and submit button.
+
+
+
 
 ## To Create Items and BOM
 
@@ -85,7 +91,7 @@ There are two ways of attaching files.
 
 ## To Create a Sales Order 
 
-1. Click on the Create button on the top right . Select the Sales Order Option. 
+1. Click on the Create button on the top right. Select the Sales Order Option. 
 
 ![Print-2 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/9c05b5dc-d71c-4bb6-934c-2e6a46e92c47)
 
@@ -146,17 +152,21 @@ There are two ways of attaching files.
 
 ![Print-19 (2)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/9adf9713-2435-4554-90d2-c624ab22e5e8)
 
-3. Add net weight and tare weight as shown below.
+3. Add the leftover fabric quantity (Return fabric) in the second row of the item section as shown below 
+
+5. Remove the second row from the item table, if there is no return fabric.
+
+4. Add net weight and tare weight as shown below.
 
 ![Print-18 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/8f343c2a-dc1e-4347-9325-c77ff933d050)
 
-4. Add packaging material as shown below
+5. Add packaging material as shown below
 
 ![image](https://github.com/ParaLogicTech/digital_printing/assets/58623315/2956468c-6015-451a-afb6-cc572660e1ce)
 
-5. Go through the details which already been filled from the print order. Save and Submit the Packing Slip.
+6. Go through the details which already been filled from the print order. Save and Submit the Packing Slip.
 
-6. Now the status of Print order is To Deliver 
+7. Now the status of Print order is To Deliver 
 
 ![Print-23 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/22e515d7-5afa-43d9-bace-b535c8eb0a81)
 
