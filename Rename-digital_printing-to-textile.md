@@ -2,7 +2,9 @@
 
 2. Run `git pull` in apps/textile
 
-2. Run in `bench console`
+3. Run `bench setup requirements && bench build`
+
+4. Run in `bench console`
 ```python
 from frappe.installer import remove_from_installed_apps, add_to_installed_apps
 
@@ -16,7 +18,10 @@ for d in patch_logs:
 
 frappe.db.commit()
 ```
+5. Run `bench restart` if running on production server
 
-4. Run `bench setup requirements && bench build && bench migrate`
+5. Run `bench migrate`
 
-5. Update Git Remote `git remote set-url upstream git@github.com:ParaLogicTech/textile.git`
+6. Update Git Remote `git remote set-url upstream git@github.com:ParaLogicTech/textile.git`
+
+7. Rename your fork from digital_printing to textile if necessary and update your fork's remote
