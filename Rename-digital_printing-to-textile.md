@@ -17,6 +17,6 @@ for d in patch_logs:
 frappe.db.commit()
 ```
 
-3. Run `bench setup requirements && bench build && bench migrate`
+4. Run `bench setup requirements && bench build && bench migrate`
 
-4. Update Git Remote `git remote set-url upstream git@github.com:ParaLogicTech/textile.git`
+5. Update Git Remote `git remote set-url upstream git@github.com:ParaLogicTech/textile.git`
