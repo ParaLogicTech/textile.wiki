@@ -1,5 +1,7 @@
 1. Rename apps/digital_printing to apps/textile
 
+2. Run `git pull` in apps/textile
+
 2. Run in `bench console`
 ```python
 from frappe.installer import remove_from_installed_apps, add_to_installed_apps
