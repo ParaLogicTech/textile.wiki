@@ -10,7 +10,6 @@
 
 2. Select the Customer and Planned delivery date as shown below.
 
-![Print-4](https://user-images.githubusercontent.com/58623315/227899713-e26e9b39-43f9-4d1b-9959-cf705156b4f5.jpg)
 
 3. If the fabric is sent by the customer, check mark on the Fabric provided by the customer
  
@@ -22,7 +21,6 @@
 
 5. All the fabric details became visible once we selected the fabric item.
 
-![Print-7](https://user-images.githubusercontent.com/58623315/227902037-ade61ca5-5e9d-46d5-9bcb-79833fd13d2b.jpg)
 
 6. Select Process Item in the Process Details section as shown below
 
@@ -94,7 +92,7 @@ There are two ways of attaching files.
 ## To Produce 
 
 1. To start production, click on the work order button on the top right as shown below.
-2. List of work order shown up on the screen of that print order. 
+2. List of work order shown up on the screen. 
 3. Click on the start button when production is going to start as shown below 
 4. Add the Qty for Material Transfer for Manufacture and submit the dialogue box as shown below
 5. Click on the Finish button once the production is done as shown below
