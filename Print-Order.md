@@ -77,92 +77,38 @@ There are two ways of attaching files.
 17. Click on the Save and submit button.
 
 
-## To Create Items and BOM
+## To Create Design Items and BOMs, Sales Order and Work Orders
 
-1. Click on the Create button at the top right. Select Create Item and BOM options. 
+1. To Create Design Items and BOMs, Sales Order and Work Orders, click on the start button on the top right as shown below.
 
-![Print-21](https://user-images.githubusercontent.com/58623315/230040943-79eea3a4-aba8-4224-9635-b21096868328.jpg)
+2. Click on Yes button to confirm as shown below.
 
-2. Now the Print order status is To Confirm the Order.
+3. A message shown up on the screen with the links of all Design Items and BOMs, Sales Order and Work Orders as shown below.
 
-![Print-1 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/2d33fdb6-4288-49fd-a8cb-db188492bca4)
+4. Now the Print order status is To Produce.
 
+## To Produce 
 
-
-## To Create a Sales Order 
-
-1. Click on the Create button on the top right. Select the Sales Order Option. 
-
-![Print-2 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/9c05b5dc-d71c-4bb6-934c-2e6a46e92c47)
-
-3. A sales order form will appear where all the details have already been filled in from the Print Order. Save and submit the Sales Order.
-
-![Print-3-2](https://github.com/ParaLogicTech/digital_printing/assets/58623315/445384ce-5b20-40e7-a009-b2746898213d)
-
-4. Now the status of the Print Order is To Receive Fabric (if Fabric is provided by the customer). If the fabric isn't provided by the customer, then the status is To Order Production. 
-
-![Print-4 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/8ed0338f-2d37-4946-a032-7a5b1eeab8cc)
+1. To start production, click on the work order button on the top right as shown below.
+2. List of work order shown up on the screen of that print order. 
+3. Click on the start button when production is going to start as shown below 
+4. Add the Qty for Material Transfer for Manufacture and submit the dialogue box as shown below
+5. Click on the Finish button once the production is done as shown below
+6. Add the Manufacturing quantity and submit the dialogue box as shown below 
+7. Now the status of Print order is To Deliver
 
 
-## To Order Production (Work Order)
 
-1. Click on Create button on the right top and Select Work Order.
+## To Deliver 
 
-![Print-5 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/b850e04d-01e4-499e-8239-4baa8892703f)
+### How to make Packing slip 
 
-2. A pop-up appeared on the screen that the work order is created as a draft. To look into the work order click on the Work Order option on the dashboard as shown below
-
-![Print-6 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/321cb367-e369-4db4-bf58-c329b826dd0e)
-
-3. Work order list will appear on the screen where work order shows up on the screen with the reference to the print order number as shown below
-
-![Print-7 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/442ccbed-d1d3-4451-b953-e03bba4ddeb3)
-
-4. All the relevant information has already been filled in from the print order. 
-
-5. Click on the Start button on the top right as shown below
-
-6. Add the Quantity for Material Transfer for Manufacture in the dialogue box as shown below
-
-7. Click on Create button to create a material transfer stock entry as shown below.
-
-8. When the Production is finished, click on the Finish button on the top right of the work order.
-
-![Print-9](https://github.com/ParaLogicTech/digital_printing/assets/58623315/bfe31c1b-933b-42fd-9cee-7b6f3a755376)
-
-9. Enter the production quantity and click on Create. Manufacture stock entry will be made automatically. 
-
-![Print-10](https://github.com/ParaLogicTech/digital_printing/assets/58623315/ce107ec5-d523-40cb-b3f8-1122b1713ff7)
-
-10. Now the status of the work order is completed.
-
-![Print-14 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/9295eb32-f32e-4e85-a321-a017ce3a81c0)
-
-11. Now the status of the Print Order is To Deliver 
-
-![Print-15 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/e7499fc1-9099-4ac9-bef5-15e945155327)
-
-## Packing Slip
-
-1. Click on Create button on the top right and select Packing Slip.
-
-![Print-16 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/d26ea917-c063-434f-b47e-e92ffdd4224e)
-
-2. New packing slip showed up on the screen. Select the Package type as shown below.
-
-![Print-19 (2)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/9adf9713-2435-4554-90d2-c624ab22e5e8)
-
+1. Click on Packing slip button on the top right.
+2. Select the Package type as shown below.
 3. Add the leftover fabric quantity (Return fabric) in the second row of the item section as shown below 
-
-5. Remove the second row from the item table, if there is no return fabric.
-
 4. Add net weight and tare weight as shown below.
 
 ![Print-18 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/8f343c2a-dc1e-4347-9325-c77ff933d050)
-
-5. Add packaging material as shown below
-
-![image](https://github.com/ParaLogicTech/digital_printing/assets/58623315/2956468c-6015-451a-afb6-cc572660e1ce)
 
 6. Go through the details which already been filled from the print order. Save and Submit the Packing Slip.
 
@@ -170,12 +116,9 @@ There are two ways of attaching files.
 
 ![Print-23 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/22e515d7-5afa-43d9-bace-b535c8eb0a81)
 
-## To Deliver 
+### How to make Delivery Note 
 
-1. Click on the Create button on the top right of the print order. Click on the Delivery Note option
-
-![Print-24 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/701e46f8-3f41-48f1-b70d-125c4b2bfc46)
-
+1. Click on the Create Delivery note button on the top right of the print order. 
 2. The Print Order has already filled in much of the information in the Delivery Note. 
 
 ![Print-25 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/5cec0a83-8f16-4055-aa6f-43910a879834)
@@ -186,11 +129,10 @@ There are two ways of attaching files.
 
 ![Print-26 (2)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/534b542c-5ba2-45bb-bb8c-454080964d99)
 
+
 ## To Bill
 
-1. Click on the Create button on the top right of the print order. Click on the Sales Invoice option
-
-![Print-27 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/7b349bbe-ccfe-4418-8acb-50a3f6a315f4)
+1. Click on the Sales Invoice button on the top right of the print order as shown below
 
 2. The Print Order has already filled in much of the information in the Delivery Note. Add Remarks (if needed).
 
@@ -202,8 +144,13 @@ There are two ways of attaching files.
 
 ![Print-30 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/d1de0fb0-1508-4a4d-b2b6-ae0302af3d67)
 
+
  # Insight 
-1. Fabric GSM: GSM stands for grams per square meter, which refers to the weight of a fabric.
+1. A stock entry of transferring the raw material warehouse to production warehouse by submitting the Qty for Material Transfer for Manufacture once we started the production in work order.
+2. A stock entry of transferring the final material to finished goods warehouse by submitting the qty to manufacture when we finished the work order.
+
+
+1. Fabric GSM: GSM stands for grams per square meter, which refers to the weight of a fabric
 2. Fabric Quantity: Fabric quantity refer to the input of the fabric before the processing, wastages are included in this quantity type
 3. Print Quantity: Print quantity refer to the output of the fabric after the processing, wastage is excluded in this quantity type.
 4. Default Order UOM: Unit of measurement in which the customer ordered 
