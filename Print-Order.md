@@ -30,7 +30,7 @@
 
 8. Select Sublimation Paper Item and Protection Paper Item if the process is Sublimation as shown below
 
-9. Click on the save button on the top right of Print Order. Before adding more information, attach the design file.
+9. Click on the save button on the top right of Print Order.
 
 **Design File Attachments**
 
