@@ -76,8 +76,12 @@ There are two ways of attaching files.
 
 17. Click on the Save and submit button.
 
+18. Now the status of Print Order is To Create Items
 
-## To Create Design Items and BOMs, Sales Order and Work Orders
+
+## To Create Items
+
+### How to create Items and BOMs, Sales Order and Work Orders
 
 1. To Create Design Items and BOMs, Sales Order and Work Orders, click on the start button on the top right as shown below.
 
