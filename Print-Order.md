@@ -30,19 +30,9 @@ There are two ways of attaching files.
 
 
 14. Add Default Gap (Inch).
-
-![Print-13](https://user-images.githubusercontent.com/58623315/227911585-a3c6cb18-9c5e-4956-8a96-1a207e57ec21.jpg)
-
 15. Add Default Wastage (%)
-
-![Print-14](https://user-images.githubusercontent.com/58623315/227911667-d3438702-f33b-4214-814d-c8f7aff5be65.jpg)
-
 16. Add Default Qty or Add the quantity separately in the column if we have more than one design as shown below .
-
-![Print-16](https://user-images.githubusercontent.com/58623315/227911839-23e45537-8969-4e9a-8c4e-c9b9f8c7af83.jpg)
-
 17. Click on the Save and submit button.
-
 18. Now the status of Print Order is To Create Items
 
 
@@ -78,42 +68,22 @@ There are two ways of attaching files.
 2. Select the Package type as shown below.
 3. Add the leftover fabric quantity (Return fabric) in the second row of the item section as shown below 
 4. Add net weight and tare weight as shown below.
-
-![Print-18 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/8f343c2a-dc1e-4347-9325-c77ff933d050)
-
-6. Go through the details which already been filled from the print order. Save and Submit the Packing Slip.
-
-7. Now the status of Print order is To Deliver 
-
-![Print-23 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/22e515d7-5afa-43d9-bace-b535c8eb0a81)
+5. Go through the details which already been filled from the print order. Save and Submit the Packing Slip.
+6. Now the status of Print order is To Deliver 
 
 ### How to make Delivery Note 
 
 1. Click on the Create Delivery note button on the top right of the print order. 
 2. The Print Order has already filled in much of the information in the Delivery Note. 
-
-![Print-25 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/5cec0a83-8f16-4055-aa6f-43910a879834)
-
 3. Go through the form and add any information as per the requirement. Click on Save and Submit
-
 4. Now the status of Print Order is To Bill
-
-![Print-26 (2)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/534b542c-5ba2-45bb-bb8c-454080964d99)
-
 
 ## To Bill
 
 1. Click on the Sales Invoice button on the top right of the print order as shown below
-
 2. The Print Order has already filled in much of the information in the Delivery Note. Add Remarks (if needed).
-
-![image](https://github.com/ParaLogicTech/digital_printing/assets/58623315/58d0ecee-b36c-4ec5-9551-927bd5dec5f2)
-
 3. Go through the form and add any information as per the requirement. Click on Save and Submit.
-
 4. Now the status of Print Order is Completed.
-
-![Print-30 (1)](https://github.com/ParaLogicTech/digital_printing/assets/58623315/d1de0fb0-1508-4a4d-b2b6-ae0302af3d67)
 
 
  # Insight 
