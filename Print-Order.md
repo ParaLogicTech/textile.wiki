@@ -2,34 +2,14 @@
 
 > Home > Digital Printing > Transactions > Print Order
 
-![Print-1](https://user-images.githubusercontent.com/58623315/227896459-4e7443b5-89e9-4afc-8415-f989b7390712.jpg)
-
 1. Go to the Print Order list and click on **Add Print Order** button.
-
-![Print-2](https://user-images.githubusercontent.com/58623315/227897447-98469be6-7be9-4f00-8e4b-af28b3eddf23.jpg)
-
 2. Select the Customer and Planned delivery date as shown below.
-
-
 3. If the fabric is sent by the customer, check mark on the Fabric provided by the customer
- 
-![Print-5](https://user-images.githubusercontent.com/58623315/227900829-e9b49075-ce4c-41fb-801f-28c9fdf23876.jpg)
-
 4. In the Fabric detail section, select the fabric item as shown below. 
-
-![Print-6](https://user-images.githubusercontent.com/58623315/227901499-ba994ab8-6c7b-47e3-ad65-8a9a882af8e3.jpg)
-
 5. All the fabric details became visible once we selected the fabric item.
-
-
 6. Select Process Item in the Process Details section as shown below
-
-![Print-8](https://user-images.githubusercontent.com/58623315/227902929-4c5e7d3c-c599-459e-b261-4f3a11a417ce.jpg)
-
 7. Select Coating Item and Softener Item if the process is Reactive as shown below
-
 8. Select Sublimation Paper Item and Protection Paper Item if the process is Sublimation as shown below
-
 9. Click on the save button on the top right of Print Order.
 
 **Design File Attachments**
@@ -39,26 +19,15 @@ There are two ways of attaching files.
 * Drag down the design file to the screen
 * Click on the attach file button on the left side of the window.
 
-![Print-17](https://user-images.githubusercontent.com/58623315/227912763-8acb2aff-9d99-435e-8d85-186cf1057f0b.jpg)
-
 10. A Pop-up window shows up where select the option My Device and attach the file. Save and submit.
-
-![Print-18](https://user-images.githubusercontent.com/58623315/230038348-15458e9a-a2dc-4435-9b56-7dbc29323d72.jpg)
-
 11. The attached file will be shown on the left side of the print order as shown below.
-
-![Print-19](https://user-images.githubusercontent.com/58623315/230039391-d23f5216-56ce-4256-8c9c-a26373d71d1a.jpg)
-
 
 **Add the following details in the design details section**
 
 12. Select Default Order UOM as shown below.
 
-![Print-11](https://user-images.githubusercontent.com/58623315/227909097-03a674c1-393e-444f-9d2a-63c302663def.jpg)
-
 13. Select Default Qty Type as shown below 
 
-![Print-12](https://user-images.githubusercontent.com/58623315/227909162-05776cd3-d31e-4c99-b902-944ae44788df.jpg)
 
 14. Add Default Gap (Inch).
 
