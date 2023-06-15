@@ -16,19 +16,19 @@ There are two ways of attaching files.
 * Drag down the design file to the screen
 * Click on the attach file button on the left side of the window.
 
-10. A Pop-up window shows up where select the option My Device and attach the file. Save and submit.
-11. The attached file will be shown on the left side of the print order as shown below.
+7. A Pop-up window shows up where select the option My Device and attach the file. Save and submit.
+8. The attached file will be shown on the left side of the print order as shown below.
 
 **Add the following details in the design details section**
 
-12. Select Default Order UOM as shown below.
-13. Select Default Qty Type as shown below 
-14. Add Default Gap (Inch).
-15. Add Default Wastage (%)
-16. Add Default Qty or Add the quantity separately in the column if we have more than one design as shown below.
-17. The item table will show the status of production, packing, and delivery as shown below.
-17. Click on the Save and Submit button.
-18. Now the status of Print Order is To Create Items
+9. Select Default Order UOM as shown below.
+10. Select Default Qty Type as shown below 
+11. Add Default Gap (Inch).
+12. Add Default Wastage (%)
+13. Add Default Qty or Add the quantity separately in the column if we have more than one design as shown below.
+14. The item table will show the status of production, packing, and delivery as shown below.
+15. Click on the Save and Submit button.
+16. Now the status of Print Order is To Create Items
 
 
 ## To Create Items
@@ -50,8 +50,6 @@ There are two ways of attaching files.
 3. Click on the Finish button once the production is done as shown below
 4. Add the Manufacturing quantity and submit the dialogue box as shown below 
 5. Now the status of the Print order is To Deliver
-
-
 
 ## To Deliver 
 
