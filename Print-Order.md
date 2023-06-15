@@ -6,11 +6,8 @@
 2. Select the Customer and Planned delivery date as shown below.
 3. If the fabric is sent by the customer, check mark on the Fabric provided by the customer
 4. In the Fabric detail section, select the fabric item as shown below. 
-5. All the fabric details became visible once we selected the fabric item.
-6. Select Process Item in the Process Details section as shown below
-7. Select Coating Item and Softener Item if the process is Reactive as shown below
-8. Select Sublimation Paper Item and Protection Paper Item if the process is Sublimation as shown below
-9. Click on the save button on the top right of Print Order.
+5. All the fabric details became visible once we selected the fabric item. Once you selected the item, the process details section will automatically be filled as shown below
+6. Click on the save button on the top right of Print Order.
 
 **Design File Attachments**
 
@@ -25,58 +22,53 @@ There are two ways of attaching files.
 **Add the following details in the design details section**
 
 12. Select Default Order UOM as shown below.
-
 13. Select Default Qty Type as shown below 
-
-
 14. Add Default Gap (Inch).
 15. Add Default Wastage (%)
-16. Add Default Qty or Add the quantity separately in the column if we have more than one design as shown below .
-17. Click on the Save and submit button.
+16. Add Default Qty or Add the quantity separately in the column if we have more than one design as shown below.
+17. The item table will show the status of production, packing, and delivery as shown below.
+17. Click on the Save and Submit button.
 18. Now the status of Print Order is To Create Items
 
 
 ## To Create Items
 
-### How to create Items and BOMs, Sales Order and Work Orders
+### How to create Items and BOMs, Sales Orders and Work Orders
 
-1. To Create Design Items and BOMs, Sales Order and Work Orders, click on the start button on the top right as shown below.
+1. Click on the start button on the top right as shown below.
 
-2. Click on Yes button to confirm as shown below.
+2. Click on the Yes button to confirm as shown below.
 
-3. A message shown up on the screen with the links of all Design Items and BOMs, Sales Order and Work Orders as shown below.
+3. A dialogue box pops up on the screen, add the Fabric qty needed for the production. Click on Submit button at the right bottom.
 
 4. Now the Print order status is To Produce.
 
 ## To Produce 
 
 1. To start production, click on the work order button on the top right as shown below.
-2. List of work order shown up on the screen. 
-3. Click on the start button when production is going to start as shown below 
-4. Add the Qty for Material Transfer for Manufacture and submit the dialogue box as shown below
-5. Click on the Finish button once the production is done as shown below
-6. Add the Manufacturing quantity and submit the dialogue box as shown below 
-7. Now the status of Print order is To Deliver
+2. List of work orders shown up on the screen. 
+3. Click on the Finish button once the production is done as shown below
+4. Add the Manufacturing quantity and submit the dialogue box as shown below 
+5. Now the status of the Print order is To Deliver
 
 
 
 ## To Deliver 
 
-### How to make Packing slip 
+### How to make a Packing slip 
 
-1. Click on Packing slip button on the top right.
+1. Click on the Packing slip button on the top right.
 2. Select the Package type as shown below.
 3. Add the leftover fabric quantity (Return fabric) in the second row of the item section as shown below 
-4. Add net weight and tare weight as shown below.
-5. Go through the details which already been filled from the print order. Save and Submit the Packing Slip.
-6. Now the status of Print order is To Deliver 
+4. Go through the details which already been filled from the print order. Save and Submit the Packing Slip.
+5. Now the status of the Print order is To Deliver 
 
-### How to make Delivery Note 
+### How to make a Delivery Note 
 
 1. Click on the Create Delivery note button on the top right of the print order. 
 2. The Print Order has already filled in much of the information in the Delivery Note. 
 3. Go through the form and add any information as per the requirement. Click on Save and Submit
-4. Now the status of Print Order is To Bill
+4. Now the status of the Print Order is To Bill
 
 ## To Bill
 
