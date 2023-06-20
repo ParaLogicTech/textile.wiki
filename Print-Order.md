@@ -54,13 +54,13 @@ There are two ways of attaching files.
 
 ![12](https://github.com/ParaLogicTech/textile/assets/58623315/191e6fa8-12b4-49b0-8af2-91a47c955650)
 
-12. Click on the Save and Submit button.
+11. Click on the Save and Submit button.
 
 11. After submission, the item table will show the status of production, packing, and delivery as shown below.
 
 ![13](https://github.com/ParaLogicTech/textile/assets/58623315/8a982d5d-49c1-45af-a111-74c513f5769b)
 
-13. Now the status of Print Order is To Confirm Order
+12. Now the status of Print Order is To Confirm Order
 
 ![14](https://github.com/ParaLogicTech/textile/assets/58623315/71f4587f-95fc-4447-a5cc-e7d7aed606ca)
 
@@ -70,36 +70,79 @@ There are two ways of attaching files.
 
 1. Click on the start button on the top right as shown below.
 
-2. Click on the Yes button to confirm as shown below.
+![15](https://github.com/ParaLogicTech/textile/assets/58623315/b71277dc-888f-4799-a34c-7b2012392c7c)
 
-3. A dialogue box pops up on the screen, add the Fabric qty needed for the production. Click on Submit button at the right bottom.
+2. A dialogue box pops up on the screen, add the Fabric qty needed for the production. It also shows the available quantity of fabric in the stock. Click on Submit button at the right bottom.
 
-4. Now the Print order status is To Produce.
+![18](https://github.com/ParaLogicTech/textile/assets/58623315/9b96ab01-3de7-47c5-b8c6-8e3008967e1e)
+
+3. A dialogue box showed up on the screen with the links of items, work orders
+
+![19](https://github.com/ParaLogicTech/textile/assets/58623315/1073d6a7-a7cc-416c-ab79-4a727260216d)
+
+4. A status bar on the top of Print Order shows the production status as shown below 
+
+![20](https://github.com/ParaLogicTech/textile/assets/58623315/0556ca75-361a-4561-ba90-9b5f5abef4a7)
+
+5. Now the Print order status is To Produce.
+
+
 
 ## To Produce 
 
 1. To start production, click on the work order button on the top right as shown below.
+
+![21](https://github.com/ParaLogicTech/textile/assets/58623315/0e28bcd5-4b5a-4de1-872b-b0540e1d151d)
+
 2. List of work orders shown up on the screen. 
-3. Click on the Finish button once the production is done as shown below
-4. Add the Manufacturing quantity and submit the dialogue box as shown below 
+
+![22](https://github.com/ParaLogicTech/textile/assets/58623315/98806278-12a4-4eb1-8ff9-912d9e734841)
+
+3. Click on the Finish button once the production is done as shown below.
+
+![25](https://github.com/ParaLogicTech/textile/assets/58623315/c1240107-c4fb-4e80-82d7-556fe42886b2)
+
+4. Add the Manufacturing quantity and submit the dialogue box as shown below.
+
+![26](https://github.com/ParaLogicTech/textile/assets/58623315/fb58eafd-e7ed-489c-807e-0b24cac43cae)
+
 5. Now the status of the Print order is To Deliver
+
+![28 (1)](https://github.com/ParaLogicTech/textile/assets/58623315/47b55d68-cc19-4c7b-9b79-fd1f0b31be94)
 
 ## To Deliver 
 
 ### How to make a Packing slip 
 
-1. Click on the Packing slip button on the top right.
-2. Select the Package type as shown below.
-3. Add the leftover fabric quantity (Return fabric) in the second row of the item section as shown below 
-4. Go through the details which already been filled from the print order. Save and Submit the Packing Slip.
-5. Now the status of the Print order is To Deliver 
+1. Packing status bar on the top of Print Order showing the packing status of the finished goods.
+
+![29 (1)](https://github.com/ParaLogicTech/textile/assets/58623315/e2593ffb-998b-47d8-b436-0947938f9d92)
+
+2. Click on the Packing slip button on the top right.
+
+![27](https://github.com/ParaLogicTech/textile/assets/58623315/fcf7913a-bb3a-4f7e-a4cd-b3a844dcc277)
+
+3. Select the Package type as shown below.
+
+![31](https://github.com/ParaLogicTech/textile/assets/58623315/77464658-7fb6-4f6a-b7c7-f7c4e08b9025)
+
+4. Add the leftover fabric quantity (Return fabric) in the second row of the packed content section as shown below.
+
+![32](https://github.com/ParaLogicTech/textile/assets/58623315/8f457e32-3bbc-48f2-a3ea-045f8ce67599)
+
+5. Go through the details which already been filled from the print order. Save and Submit the Packing Slip.
+
+![33](https://github.com/ParaLogicTech/textile/assets/58623315/0c710413-5d77-429b-b00e-38309197c6bc)
+
+6. Now the status of the Print order is To Deliver 
 
 ### How to make a Delivery Note 
 
-1. Click on the Create Delivery note button on the top right of the print order. 
-2. The Print Order has already filled in much of the information in the Delivery Note. 
-3. Go through the form and add any information as per the requirement. Click on Save and Submit
-4. Now the status of the Print Order is To Bill
+1. Delivery status bar on the top of Print Order showing the packing status of the finished goods.
+2. Click on the Create Delivery note button on the top right of the print order. 
+3. The Print Order has already filled in much of the information in the Delivery Note. 
+4. Go through the form and add any information as per the requirement. Click on Save and Submit
+5. Now the status of the Print Order is To Bill
 
 ## To Bill
 
