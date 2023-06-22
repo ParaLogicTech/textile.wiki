@@ -142,9 +142,9 @@ There are two ways of attaching files.
 2. Click on the Create Delivery note button on the top right of the print order. 
 3. The Print Order has already filled in much of the information in the Delivery Note. 
 4. Go through the form and add any information as per the requirement. Click on Save and Submit
-5. Now the status of the Print Order is To Bill
+5. Now the status of the Print Order is Completed 
 
-## To Bill
+# To Bill
 
 1. Click on the Sales Invoice button on the top right of the print order as shown below
 2. The Print Order has already filled in much of the information in the Delivery Note. Add Remarks (if needed).
@@ -152,10 +152,9 @@ There are two ways of attaching files.
 4. Now the status of Print Order is Completed.
 
 
- # Insight 
+# Insight 
 1. A stock entry of transferring the raw material warehouse to production warehouse by submitting the Qty for Material Transfer for Manufacture once we started the production in work order.
 2. A stock entry of transferring the final material to finished goods warehouse by submitting the qty to manufacture when we finished the work order.
-
 
 1. Fabric GSM: GSM stands for grams per square meter, which refers to the weight of a fabric
 2. Fabric Quantity: Fabric quantity refer to the input of the fabric before the processing, wastages are included in this quantity type
