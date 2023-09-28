@@ -4,12 +4,10 @@
 
 Please find the following links to the all documents
 
-Customers: https://github.com/ParaLogicTech/digital_printing/wiki/Customers
+**Customers:** https://github.com/ParaLogicTech/digital_printing/wiki/Customers
 
-Employee: https://github.com/ParaLogicTech/digital_printing/wiki/Employee
+**Fabric Material & Fabric Type:** https://github.com/ParaLogicTech/digital_printing/wiki/Fabric-Material-&-Fabric-Type
 
-Fabric Material & Fabric Type: https://github.com/ParaLogicTech/digital_printing/wiki/Fabric-Material-&-Fabric-Type
+**Items:** https://github.com/ParaLogicTech/digital_printing/wiki/Items
 
-Items: https://github.com/ParaLogicTech/digital_printing/wiki/Items
-
-Print Order: https://github.com/ParaLogicTech/digital_printing/wiki/Print-Order
+**Print Order:** https://github.com/ParaLogicTech/digital_printing/wiki/Print-Order
