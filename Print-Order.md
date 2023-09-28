@@ -68,11 +68,10 @@ There are two ways of attaching files.
 
 ### How to create Items and BOMs, Sales Orders and Work Orders
 
-1. Click on the start button on the top right as shown below.
+1. Click on the quick-start button on the top right as shown below.
 
-![15](https://github.com/ParaLogicTech/textile/assets/58623315/b71277dc-888f-4799-a34c-7b2012392c7c)
 
-2. A dialogue box pops up on the screen, add the Fabric qty needed for the production. It also shows the available quantity of fabric in the stock. Click on Submit button at the right bottom.
+2. A dialogue box pops up on the screen, add the Fabric qty needed for the production. It also shows the available quantity of fabric in the stock. Click on the Submit button at the right bottom.
 
 ![18](https://github.com/ParaLogicTech/textile/assets/58623315/9b96ab01-3de7-47c5-b8c6-8e3008967e1e)
 
@@ -90,7 +89,7 @@ There are two ways of attaching files.
 
 ## To Produce 
 
-1. To start production, click on the work order button on the top right as shown below.
+1. To start production, click on the work order list button on the top right as shown below.
 
 ![21](https://github.com/ParaLogicTech/textile/assets/58623315/0e28bcd5-4b5a-4de1-872b-b0540e1d151d)
 
@@ -100,11 +99,9 @@ There are two ways of attaching files.
 
 3. Click on the Finish button once the production is done as shown below.
 
-![25](https://github.com/ParaLogicTech/textile/assets/58623315/c1240107-c4fb-4e80-82d7-556fe42886b2)
 
-4. Add the Manufacturing quantity and submit the dialogue box as shown below.
+4. Add the manufacturing quantity and printer, then submit the dialogue box as shown below.
 
-![26](https://github.com/ParaLogicTech/textile/assets/58623315/fb58eafd-e7ed-489c-807e-0b24cac43cae)
 
 5. Now the status of the Print order is To Deliver
 
@@ -114,7 +111,7 @@ There are two ways of attaching files.
 
 ### How to make a Packing slip 
 
-1. Packing status bar on the top of Print Order showing the packing status of the finished goods.
+1. The packing status bar on the top of the Print Order shows the packing status of the finished goods.
 
 ![29 (1)](https://github.com/ParaLogicTech/textile/assets/58623315/e2593ffb-998b-47d8-b436-0947938f9d92)
 
@@ -140,25 +137,18 @@ There are two ways of attaching files.
 
 1. Delivery status bar on the top of Print Order showing the packing status of the finished goods.
 2. Click on the Create Delivery note button on the top right of the print order. 
-3. The Print Order has already filled in much of the information in the Delivery Note. 
+3. The Delivery Note is mostly pre-filled by the Print Order.
 4. Go through the form and add any information as per the requirement. Click on Save and Submit
 5. Now the status of the Print Order is Completed 
 
-# To Bill
-
-1. Click on the Sales Invoice button on the top right of the print order as shown below
-2. The Print Order has already filled in much of the information in the Delivery Note. Add Remarks (if needed).
-3. Go through the form and add any information as per the requirement. Click on Save and Submit.
-4. Now the status of Print Order is Completed.
-
 
 # Insight 
-1. A stock entry of transferring the raw material warehouse to production warehouse by submitting the Qty for Material Transfer for Manufacture once we started the production in work order.
-2. A stock entry of transferring the final material to finished goods warehouse by submitting the qty to manufacture when we finished the work order.
+1. A stock entry of transferring the raw material warehouse to the production warehouse by submitting the Qty for Material Transfer for Manufacture once we start the production in the work order.
+2. A stock entry of transferring the final material to the finished goods warehouse by submitting the qty to the manufacture when we finish the work order.
 
 1. Fabric GSM: GSM stands for grams per square meter, which refers to the weight of a fabric
-2. Fabric Quantity: Fabric quantity refer to the input of the fabric before the processing, wastages are included in this quantity type
-3. Print Quantity: Print quantity refer to the output of the fabric after the processing, wastage is excluded in this quantity type.
+2. Fabric Quantity: Fabric quantity refers to the amount of fabric that is inputted before processing, which includes any wastage.
+3. Print Quantity: Print quantity refers to the amount of fabric produced after processing, excluding any wastage.
 4. Default Order UOM: Unit of measurement in which the customer ordered 
 5. Default Gap (Inch): The gap between the design - Provided by the customer
 6. Default Wastage (%): Fabric wastage during the printing
