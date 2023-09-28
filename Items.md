@@ -6,15 +6,14 @@
 
 ![Print-22](https://user-images.githubusercontent.com/58623315/230056605-42a59cd4-4dbc-4da1-81fd-6059e2cc432f.jpg)
 
-2. Click on Add Item Button on the right top
+2. Click on the Add Item Button on the right top
 
 ![Print-23](https://user-images.githubusercontent.com/58623315/230056683-a1af93b6-cc33-40e7-94d0-8576e0d96e85.jpg)
 
-3. Add Item Name, Item Group, Default UOM  and other necessary information as shown below.
+3. Add Item Name, Item Group, Textile Item Type, Default UOM, and other necessary information as shown below.
 
-![Print-34](https://user-images.githubusercontent.com/58623315/230058281-ef407e07-2fff-4469-a28e-328220789dea.jpg)
 
-4. Select Material Type Code, Print Item Type as shown below. Check mark on Maintain stock if the item is stocked.
+4. Select Material Type Code, and Print Item Type as shown below. Check mark on Maintain stock if the item is stocked.
 
 ![Print-35](https://user-images.githubusercontent.com/58623315/230059015-65824d37-d734-438a-9be7-76dc0672ec0a.jpg)
 
