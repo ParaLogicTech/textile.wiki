@@ -123,7 +123,7 @@ There are two ways of attaching files.
 
 ![31](https://github.com/ParaLogicTech/textile/assets/58623315/77464658-7fb6-4f6a-b7c7-f7c4e08b9025)
 
-4. Add the leftover fabric quantity (Return fabric) in the second row of the packed content section as shown below.
+4. Add the leftover fabric quantity (Return fabric) in the packed content section as shown below.
 
 ![32](https://github.com/ParaLogicTech/textile/assets/58623315/8f457e32-3bbc-48f2-a3ea-045f8ce67599)
 
@@ -135,7 +135,7 @@ There are two ways of attaching files.
 
 ### How to make a Delivery Note 
 
-1. Delivery status bar on the top of Print Order showing the packing status of the finished goods.
+1. Delivery status bar on the top of Print Order showing the delivery status of the finished goods.
 2. Click on the Create Delivery note button on the top right of the print order. 
 3. The Delivery Note is mostly pre-filled by the Print Order.
 4. Go through the form and add any information as per the requirement. Click on Save and Submit
