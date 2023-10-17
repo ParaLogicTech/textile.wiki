@@ -11,3 +11,5 @@ Please find the following links to the all documents
 **Items:** https://github.com/ParaLogicTech/digital_printing/wiki/Items
 
 **Print Order:** https://github.com/ParaLogicTech/digital_printing/wiki/Print-Order
+
+**Pretreatment Order:** https://github.com/ParaLogicTech/textile/wiki/Pretreatment-Order
