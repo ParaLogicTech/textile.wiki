@@ -1,6 +1,6 @@
 # How to Create Print Order
 
-> Home > Digital Printing > Orders > Print Order
+> Home > Digital Printing Documents > Orders > Print Order
 
 ![1](https://github.com/ParaLogicTech/textile/assets/58623315/9d3c73a7-78d1-48e8-ab08-9187ea1e7af9)
 
