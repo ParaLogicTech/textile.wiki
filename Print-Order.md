@@ -35,7 +35,7 @@ There are two ways of attaching files.
 
 ![8](https://github.com/ParaLogicTech/textile/assets/58623315/97c85afa-6353-49ce-b23f-eef928ed9f23)
 
-7. A Pop-up window shows up where select the option My Device and attach the file. Save and submit.
+7. A pop-up window will appear. Select the "My Device" option and attach the file. Save and submit.
 
 ![9](https://github.com/ParaLogicTech/textile/assets/58623315/fd94943d-54b9-4758-a6de-f49c76639c87)
 
@@ -50,13 +50,13 @@ There are two ways of attaching files.
  
 ![11](https://github.com/ParaLogicTech/textile/assets/58623315/bcfb3586-c613-452a-b08b-c7552af68fff)
 
-10. If the Qty is different for every design, then Qty can also be set in the design details rows as shown below. 
+10. If there is a different quantity for each design, you can also specify the quantity in the design details rows, as shown below. 
 
 ![12](https://github.com/ParaLogicTech/textile/assets/58623315/191e6fa8-12b4-49b0-8af2-91a47c955650)
 
 11. Click on the Save and Submit button.
 
-11. After submission, the item table will show the status of production, packing, and delivery as shown below.
+11. After you submit, the item table will show the statuses of production, packing, and delivery as shown below.
 
 ![13](https://github.com/ParaLogicTech/textile/assets/58623315/8a982d5d-49c1-45af-a111-74c513f5769b)
 
@@ -66,12 +66,11 @@ There are two ways of attaching files.
 
 ## To Create Items
 
-### How to create Items and BOMs, Sales Orders and Work Orders
+### How to create Items and BOMs, Sales Orders, and Work Orders
 
 1. Click on the quick-start button on the top right as shown below.
 
-
-2. A dialogue box pops up on the screen, add the Fabric qty needed for the production. It also shows the available quantity of fabric in the stock. Click on the Submit button at the right bottom.
+2. A dialogue box pops up on the screen, add the Fabric qty needed for the production. Click on the Submit button as shown below.
 
 ![18](https://github.com/ParaLogicTech/textile/assets/58623315/9b96ab01-3de7-47c5-b8c6-8e3008967e1e)
 
@@ -99,9 +98,7 @@ There are two ways of attaching files.
 
 3. Click on the Finish button once the production is done as shown below.
 
-
-4. Add the manufacturing quantity and printer, then submit the dialogue box as shown below.
-
+4. Set the manufacturing quantity and printer, then submit the dialogue box as shown below.
 
 5. Now the status of the Print order is To Deliver
 
@@ -109,7 +106,7 @@ There are two ways of attaching files.
 
 ## To Deliver 
 
-### How to make a Packing slip 
+### How to Create a Packing Slip 
 
 1. The packing status bar on the top of the Print Order shows the packing status of the finished goods.
 
@@ -127,7 +124,7 @@ There are two ways of attaching files.
 
 ![32](https://github.com/ParaLogicTech/textile/assets/58623315/8f457e32-3bbc-48f2-a3ea-045f8ce67599)
 
-5. Go through the details which already been filled from the print order. Save and Submit the Packing Slip.
+5. Go through the details then Save and Submit the Packing Slip.
 
 ![33](https://github.com/ParaLogicTech/textile/assets/58623315/0c710413-5d77-429b-b00e-38309197c6bc)
 
