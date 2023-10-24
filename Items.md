@@ -13,7 +13,7 @@
 3. Add Item Name, Item Group, Textile Item Type, Default UOM, and other necessary information as shown below.
 
 
-4. Select Material Type Code, and Print Item Type as shown below. Check mark on Maintain stock if the item is stocked.
+4. Select Material Type Code, and Print Item Type as shown below. 
 
 ![Print-35](https://user-images.githubusercontent.com/58623315/230059015-65824d37-d734-438a-9be7-76dc0672ec0a.jpg)
 
